@@ -1,0 +1,36 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "/inicio",
+      "icono": "fa-solid fa-house"
+    },
+    {
+      "id": 2,
+      "nombre": "Servicios",
+      "enlace": "#",
+      "icono": "fa-solid fa-screwdriver-wrench",
+      "submenu": [
+        {
+          "id": 3,
+          "nombre": "Web",
+          "enlace": "/web",
+          "icono": "fa-solid fa-code"
+        },
+        {
+          "id": 4,
+          "nombre": "SEO",
+          "enlace": "/seo",
+          "icono": "fa-solid fa-chart-line"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Contacto",
+      "enlace": "/contacto",
+      "icono": "fa-solid fa-phone"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Dinámico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<input type="text" id="buscador" placeholder="Buscar...">
+
+
+<header>Menú Dinámico</header>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<nav id="menu"></nav>
+
+<div class="container">
+  <h3>Gestionar menú</h3>
+  <form id="form">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="text" id="enlace" placeholder="/ruta o #" required>
+    <select id="padre">
+      <option value="">Sin padre (menú principal)</option>
+    </select>
+    <button type="submit">Agregar</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
